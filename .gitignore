@@ -1,0 +1,17 @@
+# Entorno virtual
+venv/
+
+# Archivos binarios y cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Modelos y embeddings grandes
+*.faiss
+*.json
+manuales/
+
+# Configuración local y API keys
+.env
+*.log
+
